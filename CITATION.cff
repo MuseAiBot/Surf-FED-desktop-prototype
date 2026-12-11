@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: Surf-FED-desktop-prototype
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Surf FED desktop prototype: Electron browser workspace with 3-pane tab splits, parked tabs and built-in extensions."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Surf-FED-desktop-prototype"
+url: "https://museaibot.github.io/Surf-FED-desktop-prototype/"
+license: MIT
+keywords:
+  - browser
+  - electron
+  - museai
+  - surf-fed
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
