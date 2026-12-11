@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Surf-FED-desktop-prototype&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Surf-FED-desktop-prototype banner" />
 # Surf-FED-desktop-prototype
+
+![Surf-FED-desktop-prototype](assets/hero.svg)
 > Surf FED desktop prototype: Electron browser workspace with 3-pane tab splits, parked tabs and built-in extensions.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
